@@ -2,8 +2,7 @@
 
 Need help with the Beeloc Business app? We usually reply within 2 business days.
 
-**Email:** quvonchbekgafurov07@gmail.com
-**Phone:** +998 93 384 11 41
+**Contact:** the **Support** section in the App
 
 ## Frequently asked questions
 
@@ -37,8 +36,6 @@ The map needs an internet connection. Check your connection and open the screen 
 
 ## Delete my account and data
 
-In the app: **Settings → Delete account**. An SMS code is sent to your account's verified number; after you enter it, your account and all related data (profile, businesses, listings, job postings, photos, messages, saved cards) are deleted.
+In the app: **Settings → Delete account**. An SMS code is sent to your account's verified number; after you enter it, the account is closed at once and hidden from others, and saved cards are cancelled.
 
-If you cannot sign in, email quvonchbekgafurov07@gmail.com with the subject "Delete my account" and the account's phone number (with +998). We may ask you to confirm with an SMS code. Data is deleted or anonymised within 30 days; records the law requires us to keep are retained for the required period.
-
-Deletion cannot be undone.
+For 30 days the account can be restored through Support. After 30 days the account and related data (profile, businesses, listings, job postings, photos, messages, education center data) are deleted for good and can no longer be restored. Education center payment records remain in anonymised form (no name or phone); records the law requires us to keep are retained for the required period.

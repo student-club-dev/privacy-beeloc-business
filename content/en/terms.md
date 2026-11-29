@@ -1,13 +1,13 @@
 # Terms of Use
 
-**Last updated:** 9 November 2026
-**Version:** 2.0
+**Last updated:** 29 November 2026
+**Version:** 2.1
 
 ## 1. General
 
 1.1. These Terms of Use (the **Terms**) govern the use of the **Beeloc Business** mobile app (the **App**) and the services provided through it. The Terms are a public offer.
 
-1.2. The App is owned and operated by **Sole proprietor Qo'shshayev Qahhor G'afurovich** (the "Beeloc" brand), state registration of 8 September 2025, No. 7126941, address: Apt. 5, Bldg. 4, Block 14, Yunusabad District, Tashkent, Uzbekistan, email: quvonchbekgafurov07@gmail.com, phone: +998 93 384 11 41 (**we**, **us** or the **Operator**).
+1.2. The App is owned and operated by **Beeloc** (**we**, **us** or the **Operator**).
 
 1.3. The user of the App is a business owner, their representative or employee (**you** or the **User**).
 
@@ -89,7 +89,7 @@ You must not:
 
 9.1. You can delete your account at any time via **Settings → Delete account** (confirmed with an SMS code).
 
-9.2. When the account is deleted, your listings stop being shown, saved cards are unlinked and auto-payments stop. Refunds for the remaining paid period follow the Payment and Refund Policy.
+9.2. When the account is deleted, your listings stop being shown, saved cards are unlinked and auto-payments stop. Refunds for the remaining paid period follow the Payment and Refund Policy. A deleted account can be restored through Support within 30 days; after that, data is deleted for good or anonymised as described in the Privacy Policy.
 
 9.3. For serious or repeated breaches of the Terms, the Operator may block the account without prior notice.
 
@@ -107,7 +107,4 @@ You must not:
 
 ## 12. Contact
 
-**Sole proprietor Qo'shshayev Qahhor G'afurovich** ("Beeloc")
-Email: quvonchbekgafurov07@gmail.com
-Phone: +998 93 384 11 41
-Address: Apt. 5, Bldg. 4, Block 14, Yunusabad District, Tashkent, Uzbekistan
+For questions and requests, use the **Support** section in the App.

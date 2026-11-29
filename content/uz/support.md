@@ -2,8 +2,7 @@
 
 Beeloc Business ilovasi bo'yicha yordam kerakmi? Odatda 2 ish kuni ichida javob beramiz.
 
-**Email:** quvonchbekgafurov07@gmail.com
-**Telefon:** +998 93 384 11 41
+**Aloqa:** Ilovadagi **Qo'llab-quvvatlash** bo'limi
 
 ## Ko'p beriladigan savollar
 
@@ -37,8 +36,6 @@ Xarita uchun internet kerak. Aloqani tekshirib, ekranni qayta oching.
 
 ## Hisobni va ma'lumotlarni o'chirish
 
-Ilovada: **Sozlamalar → Hisobni o'chirish**. Hisobingizning tasdiqlangan raqamiga SMS kod keladi; kodni kiritganingizdan keyin hisob va unga bog'liq barcha ma'lumotlar (profil, bizneslar, e'lonlar, ish e'lonlari, rasmlar, xabarlar, saqlangan kartalar) o'chiriladi.
+Ilovada: **Sozlamalar → Hisobni o'chirish**. Hisobingizning tasdiqlangan raqamiga SMS kod keladi; kodni kiritganingizdan keyin hisob darhol yopiladi va boshqalarga ko'rinmaydi, saqlangan kartalar bekor qilinadi.
 
-Ilovaga kira olmasangiz, quvonchbekgafurov07@gmail.com manziliga "Hisobni o'chirish" mavzusida hisob telefon raqamini (+998 bilan) yozib yuboring. SMS kod bilan tasdiqlashingizni so'rashimiz mumkin. Ma'lumotlar 30 kun ichida o'chiriladi yoki anonimlashtiriladi; qonun saqlashni talab qiladigan yozuvlar belgilangan muddatgacha saqlanadi.
-
-O'chirishni qaytarib bo'lmaydi.
+30 kun davomida hisobni Qo'llab-quvvatlash orqali tiklash mumkin. 30 kundan keyin hisob va unga bog'liq ma'lumotlar (profil, bizneslar, e'lonlar, ish e'lonlari, rasmlar, xabarlar, o'quv markaz ma'lumotlari) butunlay o'chiriladi va endi tiklab bo'lmaydi. O'quv markaz to'lov yozuvlari ism va telefonsiz (anonim) qoladi; qonun saqlashni talab qiladigan yozuvlar belgilangan muddatgacha saqlanadi.

@@ -7,11 +7,8 @@ This policy sets out how payment, auto-renewal and refunds work for the paid sub
 
 ## 1. Seller
 
-**Sole proprietor Qo'shshayev Qahhor G'afurovich** (the "Beeloc" brand)
-State registration: 8 September 2025, No. 7126941
-Address: Apt. 5, Bldg. 4, Block 14, Yunusabad District, Tashkent, Uzbekistan
-Email: quvonchbekgafurov07@gmail.com
-Phone: +998 93 384 11 41
+**Beeloc**
+Contact: the **Support** section in the App
 
 ## 2. What the subscription includes
 
@@ -62,7 +59,7 @@ You pay on Atmos's secure page or with a card linked in the App. Card details ar
 
 ## 7. How to request a refund
 
-7.1. Email quvonchbekgafurov07@gmail.com with the subject "Refund", giving the account's phone number, the business name, and the payment date and amount.
+7.1. Send a refund request through the **Support** section in the App, giving the account's phone number, the business name, and the payment date and amount.
 
 7.2. We review requests within 5 business days. Approved amounts are returned to the card or account used for payment. Depending on your bank or payment system, it may take 3 to 10 business days to arrive.
 
@@ -72,4 +69,4 @@ Your payment history is shown in **Billing and subscription** in the App. An ele
 
 ## 9. Contact
 
-Payment questions: quvonchbekgafurov07@gmail.com, +998 93 384 11 41.
+Payment questions: the **Support** section in the App.

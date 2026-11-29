@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Last updated:** 10 November 2026
-**Version:** 2.1
+**Last updated:** 29 November 2026
+**Version:** 2.2
 
 This policy explains what personal data the **Beeloc Business** mobile app (the **App**) collects, why we use it, how we protect it and what rights you have. The App is made for business owners who publish their business, student discounts and job postings.
 
@@ -11,11 +11,8 @@ We process data in accordance with the Law of the Republic of Uzbekistan "On Per
 
 ## 1. Data controller
 
-**Sole proprietor Qo'shshayev Qahhor G'afurovich** (the "Beeloc" brand; **we**, **us** or the **Operator**)
-State registration: 8 September 2025, No. 7126941
-Address: Apt. 5, Bldg. 4, Block 14, Yunusabad District, Tashkent, Uzbekistan
-Email: quvonchbekgafurov07@gmail.com
-Phone: +998 93 384 11 41
+**Beeloc** (**we**, **us** or the **Operator**)
+Contact: the **Support** section in the App
 
 ## 2. Data we collect
 
@@ -62,6 +59,21 @@ When you use the Beeloc app, we collect:
 
 Recently viewed offers are stored only on your device so you can see them without an internet connection. The location and photo rules in sections 2.3 and 2.4 also apply to the Beeloc app.
 
+### 2.7. Education center management
+
+If your business type is "Education", the App lets you keep track of groups, teachers, students and their payments. In this section you (the center owner) enter data about other people:
+
+| Data | About whom | Why |
+|---|---|---|
+| Name and phone number | Teacher | Assigning them to a group; signing in to the App with this number, the teacher sees their group |
+| Pay type and amount (percent or fixed sum) | Teacher | The center's records |
+| Name, phone number, group, payment day, individual price | Student | The group list and monthly bills |
+| Monthly bills (month, amount, due date) and payment records (amount, date, note) | Student | Tracking debts and payments, sending payment reminders |
+
+The education center is responsible for making sure teachers and students (for a minor, their parent or legal guardian) know their data is entered in the App and, where required, have given consent. Do not put unnecessary personal data in a payment note: notes are kept together with the payment record.
+
+When you enter a teacher's phone number, the App only shows whether a Beeloc Business account with that verified number exists. Nothing else about that account (name, status and so on) is disclosed.
+
 ## 3. Purposes and legal bases
 
 | Purpose | Legal basis |
@@ -72,6 +84,8 @@ Recently viewed offers are stored only on your device so you can see them withou
 | Accepting subscription payments and auto-renewal | Performance of the contract |
 | Moderating listings | Performance of the contract, legitimate interest |
 | Showing your branch on the map | Consent (location permission) |
+| Keeping an education center's groups, students and payment records | Performance of the contract |
+| Keeping payment records in anonymised form after an account is deleted | Legitimate interest (integrity of financial records) |
 | Answering support requests | Legitimate interest |
 | Preventing fraud and abuse | Legitimate interest |
 | Accounting, tax records, requests from authorities | Legal obligation |
@@ -79,6 +93,8 @@ Recently viewed offers are stored only on your device so you can see them withou
 ## 4. What other people can see
 
 After approval, your business name, type, branches, working hours, photos, prices, discount terms and the contact number you enter for a listing are **publicly visible** to users of the Beeloc app. Your personal phone number, email and password are never shown in listings.
+
+The education center section is never published. A teacher assigned to a group sees that group's schedule, the students' names and phone numbers and the list of students in debt (without amounts); payment amounts, individual prices and payment days are visible only to the center owner. If a student's phone number matches a verified account in the student app (StudentClub), the student sees their groups and payment reminders there.
 
 ## 5. Who we share data with
 
@@ -99,7 +115,9 @@ Map services are also located outside Uzbekistan; they receive only the minimum 
 ## 7. How long we keep data
 
 - **Account data** - while your account is active;
-- **After the account is deleted** - data is deleted or anonymised within 30 days;
+- **When a Beeloc Business account is deleted** - data is kept hidden for 30 days (the account can be restored during this time), then deleted or anonymised (see section 8);
+- **When a Beeloc account is deleted** - data is deleted or anonymised within 30 days;
+- **Education center data** - teachers' and students' names and phone numbers are kept until the center's account is deleted; on final deletion they are erased, while monthly bills and payment records are kept **indefinitely** in anonymised form (no name or phone): amount, period, date, group and business name;
 - **Payment and accounting records** - for the period required by law;
 - **Technical logs** - up to 90 days.
 
@@ -115,9 +133,11 @@ We answer requests within 10 business days.
 
 ### Deleting your account
 
-In the App: **Settings → Delete account**. An SMS code is sent to your account's verified number; after you enter it, your account, businesses, listings, job postings, photos and saved cards are deleted. If you cannot sign in, email quvonchbekgafurov07@gmail.com with the subject "Delete my account" and the account's phone number. Deletion cannot be undone.
+In the App: **Settings → Delete account**. An SMS code is sent to your account's verified number. After you enter it:
 
-To delete your Beeloc app account, you can also email this address with the account's phone number.
+1. **Immediately** - the account is closed: sessions on all devices end, your businesses, listings, job postings and education groups are no longer visible to others, saved cards are cancelled with the payment provider, and notifications stop.
+2. **For 30 days** - your data is kept and the account can be restored through **Support**. After restoring, you need to sign in again and add your card again. During this period a new account cannot be created with the same number.
+3. **After 30 days** - the account, businesses, branches, listings, job postings, photos, support conversations, education groups and teacher and student data are deleted for good. The education center's bills and payment records remain in anonymised form (no name or phone). After this the account cannot be restored.
 
 ## 9. Security
 
@@ -133,7 +153,7 @@ We protect your data with the following measures:
 
 No service can guarantee 100% security, but we take reasonable technical and organisational measures. If a data breach is detected, we will notify you and the competent authority as required by law.
 
-If you find a security vulnerability, please report it to quvonchbekgafurov07@gmail.com.
+If you find a security vulnerability, please report it through the **Support** section in the App.
 
 ## 10. Children
 
@@ -149,7 +169,4 @@ We may update this policy. We will notify you of significant changes in the App 
 
 ## 12. Contact
 
-**Sole proprietor Qo'shshayev Qahhor G'afurovich** ("Beeloc")
-Email: quvonchbekgafurov07@gmail.com
-Phone: +998 93 384 11 41
-Address: Apt. 5, Bldg. 4, Block 14, Yunusabad District, Tashkent, Uzbekistan
+For questions and requests, use the **Support** section in the App.

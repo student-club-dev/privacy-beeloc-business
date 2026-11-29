@@ -38,7 +38,7 @@ UI = {
         "toc": "Mundarija",
         "print": "Chop etish / PDF",
         "open": "Ochish",
-        "operator": "Operator: YaTT Qo'shshayev Qahhor G'afurovich",
+        "operator": "Operator: Beeloc",
     },
     "ru": {
         "html_lang": "ru",
@@ -56,7 +56,7 @@ UI = {
         "toc": "Содержание",
         "print": "Печать / PDF",
         "open": "Открыть",
-        "operator": "Оператор: ИП Qo'shshayev Qahhor G'afurovich",
+        "operator": "Оператор: Beeloc",
     },
     "en": {
         "html_lang": "en",
@@ -74,7 +74,7 @@ UI = {
         "toc": "Contents",
         "print": "Print / PDF",
         "open": "Open",
-        "operator": "Operator: Sole proprietor Qo'shshayev Qahhor G'afurovich",
+        "operator": "Operator: Beeloc",
     },
 }
 
@@ -204,7 +204,7 @@ def page(lang, current, title, body, prefix, alt_paths, description):
 </main>
 <footer class="wrap foot">
   <p>{footer_links}</p>
-  <p>{ui['operator']} · <a href="mailto:quvonchbekgafurov07@gmail.com">quvonchbekgafurov07@gmail.com</a></p>
+  <p>{ui['operator']}</p>
   <p>© 2026 Beeloc</p>
 </footer>
 </body>

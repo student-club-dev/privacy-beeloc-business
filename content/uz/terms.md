@@ -1,13 +1,13 @@
 # Foydalanish shartlari
 
-**Oxirgi yangilanish:** 2026-yil 9-noyabr
-**Versiya:** 2.0
+**Oxirgi yangilanish:** 2026-yil 29-noyabr
+**Versiya:** 2.1
 
 ## 1. Umumiy qoidalar
 
 1.1. Ushbu Foydalanish shartlari (keyingi o'rinlarda - **Shartlar**) "Beeloc Business" mobil ilovasi (keyingi o'rinlarda - **Ilova**) va u orqali ko'rsatiladigan xizmatlardan foydalanish tartibini belgilaydi. Shartlar ommaviy oferta hisoblanadi.
 
-1.2. Ilova egasi va operatori: **YaTT Qo'shshayev Qahhor G'afurovich** ("Beeloc" brendi), davlat ro'yxatidan o'tkazilgan: 08.09.2025, ro'yxat raqami 7126941, manzil: Toshkent shahri, Yunusobod tumani, 14-mavze, 4-uy, 5-xonadon, email: quvonchbekgafurov07@gmail.com, telefon: +998 93 384 11 41 (keyingi o'rinlarda - **Biz** yoki **Operator**).
+1.2. Ilova egasi va operatori: **Beeloc** (keyingi o'rinlarda - **Biz** yoki **Operator**).
 
 1.3. Ilovadan foydalanuvchi tadbirkor, uning vakili yoki xodimi (keyingi o'rinlarda - **Siz** yoki **Foydalanuvchi**) hisoblanadi.
 
@@ -89,7 +89,7 @@ Quyidagilar taqiqlanadi:
 
 9.1. Siz istalgan vaqtda **Sozlamalar → Hisobni o'chirish** orqali (SMS kod bilan tasdiqlab) hisobingizni o'chirishingiz mumkin.
 
-9.2. Hisob o'chirilganda e'lonlaringiz ko'rsatilishi to'xtaydi, saqlangan kartalar bog'lanishi bekor qilinadi va avtomatik to'lov to'xtaydi. To'langan obunaning qolgan davri uchun pul qaytarish To'lov va qaytarish siyosatiga muvofiq amalga oshiriladi.
+9.2. Hisob o'chirilganda e'lonlaringiz ko'rsatilishi to'xtaydi, saqlangan kartalar bog'lanishi bekor qilinadi va avtomatik to'lov to'xtaydi. To'langan obunaning qolgan davri uchun pul qaytarish To'lov va qaytarish siyosatiga muvofiq amalga oshiriladi. O'chirilgan hisobni 30 kun ichida Qo'llab-quvvatlash orqali tiklash mumkin; shundan keyin ma'lumotlar Maxfiylik siyosatiga muvofiq butunlay o'chiriladi yoki anonimlashtiriladi.
 
 9.3. Shartlar qo'pol yoki takroran buzilganda Operator hisobni oldindan ogohlantirmasdan bloklashi mumkin.
 
@@ -107,7 +107,4 @@ Quyidagilar taqiqlanadi:
 
 ## 12. Aloqa
 
-**YaTT Qo'shshayev Qahhor G'afurovich** ("Beeloc")
-Email: quvonchbekgafurov07@gmail.com
-Telefon: +998 93 384 11 41
-Manzil: Toshkent shahri, Yunusobod tumani, 14-mavze, 4-uy, 5-xonadon
+Savol va murojaatlar uchun Ilovada **Qo'llab-quvvatlash** bo'limi bor.

@@ -7,11 +7,8 @@ Ushbu siyosat "Beeloc Business" ilovasidagi pullik obuna uchun to'lov, avtomatik
 
 ## 1. Sotuvchi
 
-**YaTT Qo'shshayev Qahhor G'afurovich** ("Beeloc" brendi)
-Davlat ro'yxatidan o'tkazilgan: 08.09.2025, ro'yxat raqami 7126941
-Manzil: Toshkent shahri, Yunusobod tumani, 14-mavze, 4-uy, 5-xonadon
-Email: quvonchbekgafurov07@gmail.com
-Telefon: +998 93 384 11 41
+**Beeloc**
+Aloqa: Ilovadagi **Qo'llab-quvvatlash** bo'limi
 
 ## 2. Obuna nima beradi
 
@@ -62,7 +59,7 @@ To'lov Atmos'ning himoyalangan sahifasida yoki Ilovada bog'langan karta orqali a
 
 ## 7. Qaytarish tartibi
 
-7.1. Qaytarish so'rovini quvonchbekgafurov07@gmail.com manziliga "Pulni qaytarish" mavzusida yuboring: hisob telefon raqami, biznes nomi, to'lov sanasi va summasini ko'rsating.
+7.1. Qaytarish so'rovini Ilovadagi **Qo'llab-quvvatlash** bo'limi orqali yuboring: hisob telefon raqami, biznes nomi, to'lov sanasi va summasini ko'rsating.
 
 7.2. So'rov 5 ish kuni ichida ko'rib chiqiladi. Tasdiqlangan summa to'lov qilingan kartaga yoki hisobga qaytariladi. Pulning hisobingizga tushishi bank yoki to'lov tizimiga qarab 3 dan 10 ish kunigacha davom etishi mumkin.
 
@@ -72,4 +69,4 @@ To'lovlar tarixi Ilovadagi **To'lov va obuna** bo'limida ko'rsatiladi. Qonunchil
 
 ## 9. Aloqa
 
-To'lov bo'yicha savollar: quvonchbekgafurov07@gmail.com, +998 93 384 11 41.
+To'lov bo'yicha savollar: Ilovadagi **Qo'llab-quvvatlash** bo'limi.

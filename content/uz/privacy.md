@@ -1,7 +1,7 @@
 # Maxfiylik siyosati
 
-**Oxirgi yangilanish:** 2026-yil 10-noyabr
-**Versiya:** 2.1
+**Oxirgi yangilanish:** 2026-yil 29-noyabr
+**Versiya:** 2.2
 
 Ushbu siyosat "Beeloc Business" mobil ilovasi (keyingi o'rinlarda - **Ilova**) qanday shaxsga doir ma'lumotlarni yig'ishi, ulardan nima maqsadda foydalanishi, qanday himoya qilishi va Sizning huquqlaringizni tushuntiradi. Ilova o'z biznesini, chegirma va ish e'lonlarini joylaydigan tadbirkorlar uchun mo'ljallangan.
 
@@ -11,11 +11,8 @@ Ma'lumotlarni qayta ishlash O'zbekiston Respublikasining "Shaxsga doir ma'lumotl
 
 ## 1. Ma'lumotlar operatori
 
-**YaTT Qo'shshayev Qahhor G'afurovich** ("Beeloc" brendi, keyingi o'rinlarda - **Biz** yoki **Operator**)
-Davlat ro'yxatidan o'tkazilgan: 08.09.2025, ro'yxat raqami 7126941
-Manzil: Toshkent shahri, Yunusobod tumani, 14-mavze, 4-uy, 5-xonadon
-Email: quvonchbekgafurov07@gmail.com
-Telefon: +998 93 384 11 41
+**Beeloc** (keyingi o'rinlarda - **Biz** yoki **Operator**)
+Aloqa: Ilovadagi **Qo'llab-quvvatlash** bo'limi
 
 ## 2. Qanday ma'lumotlarni yig'amiz
 
@@ -62,6 +59,21 @@ Beeloc ilovasidan foydalanganingizda quyidagi ma'lumotlar yig'iladi:
 
 Yaqinda ko'rilgan takliflar faqat qurilmangizda saqlanadi va internet bo'lmaganda ham ko'rish uchun ishlatiladi. Joylashuv va rasmlar bo'yicha 2.3 va 2.4-bandlardagi qoidalar Beeloc ilovasiga ham amal qiladi.
 
+### 2.7. O'quv markaz boshqaruvi
+
+Biznes turi "Ta'lim" bo'lsa, Ilovada guruhlar, o'qituvchilar, o'quvchilar va ularning to'lovlari hisobini yuritish mumkin. Bu bo'limda Siz (o'quv markaz egasi) boshqa shaxslar haqidagi ma'lumotlarni kiritasiz:
+
+| Ma'lumot | Kim haqida | Nima uchun |
+|---|---|---|
+| Ism va telefon raqami | O'qituvchi | Guruhga biriktirish; o'qituvchi shu raqam bilan Ilovaga kirganda o'z guruhini ko'radi |
+| Oylik turi va miqdori (foiz yoki summa) | O'qituvchi | Markaz hisobini yuritish |
+| Ism, telefon raqami, guruhi, to'lov kuni, alohida narx | O'quvchi | Guruh ro'yxati va oylik hisoblarni yuritish |
+| Oylik hisoblar (oy, summa, muddat) va to'lov yozuvlari (summa, sana, izoh) | O'quvchi | Qarz va to'lovlarni hisobga olish, to'lov eslatmalarini yuborish |
+
+O'qituvchi va o'quvchi (voyaga yetmagan bo'lsa - ota-onasi yoki qonuniy vakili) o'z ma'lumotlari Ilovaga kiritilishidan xabardor bo'lishi va zarur hollarda rozilik berishi uchun o'quv markaz javobgar. To'lov izohiga ortiqcha shaxsga doir ma'lumot yozmang: izohlar to'lov yozuvi bilan birga saqlanadi.
+
+O'qituvchi raqamini kiritganingizda Ilova faqat shu raqam bilan tasdiqlangan Beeloc Business hisobi bor yoki yo'qligini ko'rsatadi. O'sha hisob haqida boshqa hech qanday ma'lumot (ism, holat va h.k.) berilmaydi.
+
 ## 3. Ma'lumotlardan foydalanish maqsadlari va asoslari
 
 | Maqsad | Huquqiy asos |
@@ -72,6 +84,8 @@ Yaqinda ko'rilgan takliflar faqat qurilmangizda saqlanadi va internet bo'lmagand
 | Obuna to'lovini qabul qilish va avtomatik uzaytirish | Shartnomani bajarish |
 | E'lonlarni moderatsiyadan o'tkazish | Shartnomani bajarish, qonuniy manfaat |
 | Filialni xaritada ko'rsatish | Rozilik (joylashuv ruxsati) |
+| O'quv markaz guruhlari, o'quvchilar hisobi va to'lov yozuvlarini yuritish | Shartnomani bajarish |
+| To'lov yozuvlarini hisob o'chirilgandan keyin anonim saqlash | Qonuniy manfaat (moliyaviy yozuvlarning yaxlitligi) |
 | Qo'llab-quvvatlash murojaatlariga javob berish | Qonuniy manfaat |
 | Firibgarlik va suiiste'molning oldini olish | Qonuniy manfaat |
 | Buxgalteriya va soliq hisobini yuritish, davlat organlari so'rovlari | Qonun talabi |
@@ -79,6 +93,8 @@ Yaqinda ko'rilgan takliflar faqat qurilmangizda saqlanadi va internet bo'lmagand
 ## 4. Boshqalarga nima ko'rinadi
 
 Moderatsiyadan o'tgandan keyin biznes nomi, turi, filiallari, ish vaqti, rasmlari, narxlari, chegirma shartlari va e'lon uchun Siz kiritgan aloqa raqami Beeloc ilovasi foydalanuvchilariga **ochiq ko'rinadi**. Shaxsiy telefon raqamingiz, emailingiz va parolingiz e'lonlarda ko'rsatilmaydi.
+
+O'quv markaz bo'limi ochiq e'lon qilinmaydi. Guruhga biriktirilgan o'qituvchi o'z guruhining jadvalini, o'quvchilar ismi va telefon raqamini hamda qarzdor o'quvchilar ro'yxatini (summalarsiz) ko'radi; to'lov summalari, alohida narx va to'lov kuni faqat markaz egasiga ko'rinadi. O'quvchining telefon raqami talabalar ilovasidagi (StudentClub) tasdiqlangan hisobga mos kelsa, o'quvchi o'sha ilovada o'z guruhlarini va to'lov eslatmalarini ko'radi.
 
 ## 5. Ma'lumotlar kimga uzatiladi
 
@@ -99,7 +115,9 @@ Xarita xizmatlari ham O'zbekistondan tashqarida joylashgan; ularga faqat xarita 
 ## 7. Qancha muddat saqlanadi
 
 - **Hisob ma'lumotlari** - hisob faol bo'lgan davrda;
-- **Hisob o'chirilgandan keyin** - ma'lumotlar 30 kun ichida o'chiriladi yoki anonimlashtiriladi;
+- **Beeloc Business hisobi o'chirilganda** - ma'lumotlar 30 kun yashirin holda saqlanadi (shu muddatda hisobni tiklash mumkin), so'ng o'chiriladi yoki anonimlashtiriladi (8-bandga qarang);
+- **Beeloc hisobi o'chirilganda** - ma'lumotlar 30 kun ichida o'chiriladi yoki anonimlashtiriladi;
+- **O'quv markaz ma'lumotlari** - o'qituvchi va o'quvchi ismi va telefon raqami markaz hisobi o'chirilgunicha saqlanadi; hisob butunlay o'chirilganda ular o'chiriladi, oylik hisoblar va to'lov yozuvlari esa ism va telefonsiz (anonim) holda **muddatsiz** saqlanadi: summa, davr, sana, guruh va biznes nomi;
 - **To'lov va buxgalteriya yozuvlari** - qonunda belgilangan muddatda;
 - **Texnik jurnallar (loglar)** - 90 kungacha.
 
@@ -115,9 +133,11 @@ So'rovlarga 10 ish kuni ichida javob beramiz.
 
 ### Hisobni o'chirish
 
-Ilovada: **Sozlamalar → Hisobni o'chirish**. Hisobingizning tasdiqlangan raqamiga SMS kod yuboriladi; kodni kiritganingizdan keyin hisob, bizneslar, e'lonlar, ish e'lonlari, rasmlar va saqlangan kartalar o'chiriladi. Ilovaga kira olmasangiz, quvonchbekgafurov07@gmail.com manziliga "Hisobni o'chirish" mavzusida hisob telefon raqamini yozib yuboring. O'chirishni qaytarib bo'lmaydi.
+Ilovada: **Sozlamalar → Hisobni o'chirish**. Hisobingizning tasdiqlangan raqamiga SMS kod yuboriladi. Kodni kiritganingizdan keyin:
 
-Beeloc ilovasidagi hisobingizni o'chirish uchun ham shu email manziliga hisob telefon raqamini yozib yuborishingiz mumkin.
+1. **Darhol** - hisob yopiladi: barcha qurilmalardagi sessiyalar tugatiladi, bizneslar, e'lonlar, ish e'lonlari va o'quv guruhlari boshqalarga ko'rinmaydi, saqlangan kartalar to'lov tashkilotida bekor qilinadi, bildirishnomalar to'xtaydi.
+2. **30 kun davomida** - ma'lumotlar saqlanadi va hisobni **Qo'llab-quvvatlash** orqali tiklash mumkin. Tiklangandan keyin qayta kirish va kartani qayta qo'shish kerak bo'ladi. Bu muddatda shu raqam bilan yangi hisob ochib bo'lmaydi.
+3. **30 kundan keyin** - hisob, bizneslar, filiallar, e'lonlar, ish e'lonlari, rasmlar, qo'llab-quvvatlash yozishmalari, o'quv guruhlari, o'qituvchi va o'quvchi ma'lumotlari butunlay o'chiriladi. O'quv markaz hisoblari va to'lov yozuvlari ism va telefonsiz (anonim) qoladi. Bu bosqichdan keyin hisobni tiklab bo'lmaydi.
 
 ## 9. Xavfsizlik
 
@@ -133,7 +153,7 @@ Ma'lumotlaringizni himoya qilish uchun quyidagi choralarni qo'llaymiz:
 
 Hech bir xizmat 100% xavfsizlikni kafolatlay olmaydi, biroq biz oqilona texnik va tashkiliy choralarni ko'ramiz. Ma'lumotlar sizib chiqishi aniqlansa, qonunda belgilangan tartibda Sizni va vakolatli organni xabardor qilamiz.
 
-Xavfsizlik zaifligini topsangiz, iltimos, quvonchbekgafurov07@gmail.com manziliga xabar bering.
+Xavfsizlik zaifligini topsangiz, iltimos, Ilovadagi **Qo'llab-quvvatlash** bo'limi orqali xabar bering.
 
 ## 10. Bolalar
 
@@ -149,7 +169,4 @@ Siyosat yangilanishi mumkin. Muhim o'zgarishlar haqida Ilova orqali oldindan xab
 
 ## 12. Aloqa
 
-**YaTT Qo'shshayev Qahhor G'afurovich** ("Beeloc")
-Email: quvonchbekgafurov07@gmail.com
-Telefon: +998 93 384 11 41
-Manzil: Toshkent shahri, Yunusobod tumani, 14-mavze, 4-uy, 5-xonadon
+Savol va murojaatlar uchun Ilovada **Qo'llab-quvvatlash** bo'limi bor.
