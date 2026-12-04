@@ -19,7 +19,7 @@
 
 2.2. Joylangan e'lonlar bizning talabalar uchun ilovamizda ko'rsatiladi. Talaba va biznes o'rtasidagi savdo yoki xizmat ko'rsatish munosabati bevosita Siz bilan talaba o'rtasida yuzaga keladi - Operator bu munosabatning tarafi emas.
 
-2.3. Xizmatning ayrim qismlari pullik obuna asosida taqdim etiladi. Narx, to'lov va qaytarish tartibi **To'lov va qaytarish siyosati**da belgilangan va u ushbu Shartlarning ajralmas qismi hisoblanadi.
+2.3. Xizmatning ayrim qismlari pullik: biznes uchun **obuna**, e'lonni **TOPga chiqarish** va **reklama**. Narx har doim to'lovdan oldin Ilovada ko'rsatiladi. Har bir to'lov uchun pulni qaytarishni to'lovdan keyin 24 soat ichida Ilovada so'rash mumkin; tasdiqlansa boshlangan kunlar ushlanib, qolgani qaytariladi. Narx, to'lov va qaytarish tartibi **To'lov va qaytarish siyosati**da belgilangan va u ushbu Shartlarning ajralmas qismi hisoblanadi.
 
 ## 3. Hisob
 

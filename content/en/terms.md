@@ -19,7 +19,7 @@
 
 2.2. Published listings are shown in our student app. Any sale or service relationship arises directly between you and the student - the Operator is not a party to it.
 
-2.3. Some parts of the service are provided under a paid subscription. Prices, payment and refunds are governed by the **Payment and Refund Policy**, which forms an integral part of these Terms.
+2.3. Some parts of the service are paid: the **subscription** for a business, listing **TOP** and **promotions**. The price is always shown in the App before you pay. You can ask for a refund of any payment in the App within 24 hours of paying; if approved, the started days are kept and the rest is returned. Prices, payment and refunds are set out in the **Payment and Refund Policy**, which forms an integral part of these Terms.
 
 ## 3. Account
 

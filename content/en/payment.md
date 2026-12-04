@@ -1,18 +1,22 @@
 # Payment and Refund Policy
 
-**Last updated:** 9 November 2026
-**Version:** 1.0
+**Last updated:** 5 December 2026
+**Version:** 2.0
 
-This policy sets out how payment, auto-renewal and refunds work for the paid subscription in the **Beeloc Business** app. It forms an integral part of the Terms of Use.
+This policy sets out how payment, auto-renewal and refunds work for the paid services in the **Beeloc Business** app — the subscription, listing TOP and promotions. It forms an integral part of the Terms of Use.
 
 ## 1. Seller
 
 **Beeloc**
 Contact: the **Support** section in the App
 
-## 2. What the subscription includes
+## 2. Paid services
 
-A subscription is taken out separately for each business. While it is active, your business's listings are shown in the student app and subscription features are available. If the subscription ends and is not renewed, these features are paused; your business and listings are not deleted and come back when the subscription is reactivated.
+**Subscription.** A subscription is taken out separately for each business. While it is active, your business's listings are shown in the student app and subscription features are available. If the subscription ends and is not renewed, these features are paused; your business and listings are not deleted and come back when the subscription is reactivated.
+
+**Listing TOP.** For the chosen days your listing is shown higher in the student feed. TOP days bought one after another for the same listing add up.
+
+**Promotions.** Your listing or post is shown to the audience you choose (gender, age, region, university, year) for the set number of days within a daily budget.
 
 ## 3. Price
 
@@ -23,6 +27,8 @@ A subscription is taken out separately for each business. While it is active, yo
 3.3. The price is fixed at the time of payment and does not change during the paid period. Rate changes are announced in the App at least 10 days in advance and apply from the next payment.
 
 3.4. Prices are in Uzbek soum. The payment provider's fee is not charged to you separately.
+
+3.5. The price of TOP and promotions is shown in the App before payment and calculated by the server: TOP by the chosen plan (number of days), promotions as daily budget × number of days.
 
 ## 4. Payment methods
 
@@ -45,23 +51,37 @@ You pay on Atmos's secure page or with a card linked in the App. Card details ar
 
 ## 6. Refunds
 
-6.1. You get a full refund if:
+6.1. **Deadline.** You can ask for a refund of any payment (subscription, including an auto-renewal charge, TOP and promotions) **within 24 hours of paying**. After 24 hours requests are not accepted (except for the cases in 6.5).
 
-- you were charged twice for the same period;
-- you were charged because of a technical error but the subscription was not activated;
-- the service was completely unavailable for more than 3 days through the Operator's fault - pro rata for the days it was down.
+6.2. **Calculation.** **Every started day** of the paid period counts as used and is not refunded. Refund = amount paid × remaining days ÷ total days (rounded down to a whole soum). If the paid period has not started yet (for example, a prepaid next period or a queued TOP), the full amount is refunded.
 
-6.2. If you cancel a multi-month subscription (3, 6 or 12 months) early, we refund the months not yet started. The current month that has already started is not refunded.
+6.3. **When it is calculated.** Days are counted **when the request is approved**. While it is under review, the service keeps running. Before you send it, the App shows an estimate of what comes back "if approved now".
 
-6.3. A 1-month subscription is not refunded after activation; turning off auto-renewal stops the next charge.
+6.4. **After approval:**
 
-6.4. If the account was blocked for a serious breach of the Terms, the payment may not be refunded.
+- the subscription is cut to the end of the kept days and auto-renewal is turned off; for a subscription, only the business's latest paid period can be refunded;
+- TOP ends at the end of that purchase's kept days (other TOP purchases stay);
+- the promotion is stopped.
+
+6.5. In these cases money is refunded regardless of the 24-hour limit:
+
+- you were charged twice for the same service — in full;
+- money was taken because of a technical error but the service was not activated — in full;
+- the service was completely down for more than 3 days through the Operator's fault — pro rata for the days it did not work.
+
+6.6. If the account was blocked for a serious breach of the Terms, or content was removed for breaking the rules, the payment may not be refunded.
 
 ## 7. How to request a refund
 
-7.1. Send a refund request through the **Support** section in the App, giving the account's phone number, the business name, and the payment date and amount.
+7.1. Tap **"Request a refund"** on the relevant screen of the App: **Billing and subscription** for the subscription, the listing's TOP sheet for TOP, the promotion details for a promotion. Add a reason if you like and send the request. The button is shown only within the 24 hours.
 
-7.2. We review requests within 5 business days. Approved amounts are returned to the card or account used for payment. Depending on your bank or payment system, it may take 3 to 10 business days to arrive.
+7.2. An administrator reviews the request as soon as possible and within 5 business days at the latest. Its status ("Under review", "Refunded", "Declined") is shown on the same screen and you get a notification about the decision. A declined request shows the reason.
+
+7.3. The approved amount goes back to the card or account you paid from. It takes 3 to 10 business days to arrive, depending on your bank or payment system.
+
+7.4. For the cases in 6.5, write to **Support** in the App with your account phone number, business name, payment date and amount.
+
+7.5. One refund request can be made per payment.
 
 ## 8. Receipts
 
