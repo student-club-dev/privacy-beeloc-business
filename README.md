@@ -10,7 +10,9 @@ content/<til>/<hujjat>.md   ← YAGONA manba: matnni faqat shu yerda o'zgartirin
 build.py                    ← markdown → HTML
 uz/ ru/ en/                 ← yig'ilgan sahifalar (qo'lda tahrirlamang)
 privacy-policy.html         ← App Store / Play Console'da ro'yxatdan o'tgan eski manzil (en)
-support.html                ← App Store "Support URL" (en)
+support.html                ← App Store "Support URL" (en) — eski; App Store endi ios/ dagisini ishlatadi
+content/ios/<til>/*.md      ← iOS ilova uchun (to'lovsiz, App Store 2.5.19): terms/privacy = ilovaning iosMain legal md'lari
+ios/                        ← iOS sahifalar: ios/privacy-policy.html (Privacy URL), ios/support.html (Support URL)
 assets/                     ← style.css, favicon
 ```
 

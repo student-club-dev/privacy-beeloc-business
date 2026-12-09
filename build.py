@@ -83,6 +83,13 @@ LANG_LABEL = {"uz": "O'zbekcha", "ru": "Русский", "en": "English"}
 # Old URLs already registered in App Store Connect and Play Console: keep them serving full pages.
 LEGACY = {"privacy-policy.html": ("en", "privacy"), "support.html": ("en", "support")}
 
+# iOS app (App Store 2.5.19: iOS sells nothing). Separate pages from content/ios/<lang>/*.md with no
+# payment page and no link to it; App Store Connect points at ios/privacy-policy.html and ios/support.html.
+# terms/privacy text = the iOS app's own legal md (dev/core/uikit/src/iosMain/.../files/legal).
+IOS_DIR = "ios"
+IOS_DOCS = ["terms", "privacy", "support"]
+IOS_LEGACY = {"privacy-policy.html": ("en", "privacy"), "support.html": ("en", "support")}
+
 
 # ---------- markdown ----------
 
@@ -166,19 +173,21 @@ def render(md: str):
 
 # ---------- page shell ----------
 
-def page(lang, current, title, body, prefix, alt_paths, description):
+def page(lang, current, title, body, prefix, alt_paths, description, docs=DOCS, home=None, assets=None):
     ui = UI[lang]
+    assets = prefix if assets is None else assets
+    home = home or f"{lang}/index.html"
     cur_page, cur_lang = ' aria-current="page"', ' aria-current="true"'
     nav = "".join(
         f'<a href="{prefix}{lang}/{d}.html"{cur_page if d == current else ""}>{ui["nav"][d]}</a>'
-        for d in DOCS
+        for d in docs
     )
     langs = "".join(
         f'<a href="{prefix}{alt_paths[l]}" lang="{l}"{cur_lang if l == lang else ""}>{l.upper()}</a>'
         for l in LANGS
     )
     hreflang = "".join(f'<link rel="alternate" hreflang="{l}" href="{prefix}{alt_paths[l]}">' for l in LANGS)
-    footer_links = " · ".join(f'<a href="{prefix}{lang}/{d}.html">{ui["nav"][d]}</a>' for d in DOCS)
+    footer_links = " · ".join(f'<a href="{prefix}{lang}/{d}.html">{ui["nav"][d]}</a>' for d in docs)
     return f"""<!doctype html>
 <html lang="{ui['html_lang']}">
 <head>
@@ -188,13 +197,13 @@ def page(lang, current, title, body, prefix, alt_paths, description):
 <meta name="description" content="{html.escape(description)}">
 <meta name="theme-color" content="#0b1f4d">
 {hreflang}
-<link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{prefix}assets/style.css">
+<link rel="icon" href="{assets}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{assets}assets/style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="{prefix}{lang}/index.html"><span class="dot"></span>{ui['brand']}</a>
+    <a class="brand" href="{prefix}{home}"><span class="dot"></span>{ui['brand']}</a>
     <nav class="langs" aria-label="Language">{langs}</nav>
   </div>
   <div class="wrap"><nav class="tabs" aria-label="Documents">{nav}</nav></div>
@@ -259,10 +268,36 @@ def build():
             encoding="utf-8")
         written.append(name)
 
+    written += build_ios()
+
     (ROOT / "index.html").write_text(ROOT_INDEX, encoding="utf-8")
     (ROOT / "404.html").write_text(ROOT_INDEX, encoding="utf-8")
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
     written += ["index.html", "404.html"]
+    return written
+
+
+def build_ios():
+    """ios/<lang>/{terms,privacy,support}.html + ios/privacy-policy.html, ios/support.html (en)."""
+    written, src = [], CONTENT / IOS_DIR
+    base = ROOT / IOS_DIR
+
+    def one(lang, d, out, prefix, assets):
+        title, body, toc = render((src / lang / f"{d}.md").read_text(encoding="utf-8"))
+        alts = {l: f"{l}/{d}.html" for l in LANGS}
+        out.write_text(
+            page(lang, d, f"{title} - Beeloc Business", doc_body(lang, title, body, toc), prefix, alts,
+                 UI[lang]["desc"][d], docs=IOS_DOCS, home=f"{lang}/privacy.html", assets=assets),
+            encoding="utf-8")
+
+    for lang in LANGS:
+        (base / lang).mkdir(parents=True, exist_ok=True)
+        for d in IOS_DOCS:
+            one(lang, d, base / lang / f"{d}.html", "../", "../../")
+            written.append(f"{IOS_DIR}/{lang}/{d}.html")
+    for name, (lang, d) in IOS_LEGACY.items():
+        one(lang, d, base / name, "", "../")
+        written.append(f"{IOS_DIR}/{name}")
     return written
 
 
